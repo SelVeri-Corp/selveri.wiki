@@ -29,7 +29,7 @@ This document outlines the development lifecycle for **SelVeri**, structured int
 - [ ] **Interpreter: Part I (Imperative Core)**
   - Implement the `Store` (state memory).
   - Implement execution rules for assignments, `if-else`, and `while` loops.
-  - *Milestone:* Execute standard algorithms (e.g., Factorial, GCD) without verification.
+  - *Milestone:* Execute standard algorithms without verification.
 - [ ] **Interpreter: Part II (Logic Engine)**
   - Integrate the Z3 SMT Solver into the runtime.
   - Implement the translation layer: `Concrete State` $\rightarrow$ `Z3 Constraints`.
