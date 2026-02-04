@@ -24,7 +24,7 @@ This document outlines the development lifecycle for **SelVeri**, structured int
 *Build the interpreter pipeline using Python and Z3.*
 
 - [ ] **Parser Implementation**
-  - Implement the Lexer and Parser (using ANTLR or custom recursive descent).
+  - Implement the Lexer and Parser.
   - Generate the Abstract Syntax Tree (AST) from `.sv` source files.
 - [ ] **Interpreter: Part I (Imperative Core)**
   - Implement the `Store` (state memory).
