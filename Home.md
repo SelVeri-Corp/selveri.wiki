@@ -9,7 +9,7 @@ Unlike traditional languages that rely on runtime errors or unit tests to catch 
 
 * Dynamic Verification: Specifications are checked precisely when execution reaches them. If a state violates the logic, the program halts with a precise Verification Error.
 
-* Incremental Solving: Utilizes Z3's incremental mode to efficiently track state changes without restarting the solver at every step.0
+* Incremental Solving: Utilizes Z3's incremental mode to efficiently track state changes without restarting the solver at every step.
 
 
 ## 📐 Formal Foundations
