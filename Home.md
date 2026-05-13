@@ -1,4 +1,4 @@
-# CMPE492 — SelVeri: Self Verifying Programming Language
+# SelVeri: Self Verifying Programming Language
 
 SelVeri is an **educational, imperative** programming language designed to bridge the gap between sequential programming and formal methods.
 
