@@ -17,7 +17,7 @@ SelVeri’s execution model is grounded in **Structural Operational Semantics (S
 
 * Small-Step Semantics: The language is defined by a transition relation where each "execution step" moves the system from one configuration $\langle S, \sigma, s \rangle$ to the next $\langle S', \sigma', s' \rangle$, where:
   * $S$: The remaining statement(s) to execute
-  * $\sigma$: The current program state (store), mapping variables to their concrete integer or list values.
+  * $\sigma$: The current program state (store), mapping variables to their concrete integer, real or list values.
   * $s$: The current scope, mapping variables to their declared types.
 
 * State-Based Verification: Logical specifications are treated as predicates over the current store $\sigma$. When the interpreter encounters a specification block $\{ \phi \}$, it snapshots the current values in $\sigma$, translates them into Z3 constraints, and verifies if $(\sigma, s) \models \phi$.
